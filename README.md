@@ -40,7 +40,7 @@ Welcome to **Velvet Pour**, a modern and elegant website  project inspired by hi
 To run this project locally:
 
 ```bash
-git  https://github.com/Prince-verma56/Velvet-Pour.git
+gh repo clone Daksh-o1/animatedDrinkWeb
 cd Velvet-Pour
 npm install     # if using React or any build tools
 npm start       # or open index.html directly if it's a static site
